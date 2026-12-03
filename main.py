@@ -5,7 +5,7 @@ Writes one short office-life joke to /output/entry.txt.
 
 import os
 
-JOKE = "My train is late so often, the conductor now apologises to me by name."
+JOKE = "I promoted the empty cubicle to manager; it approved my leave before I asked."
 
 
 def main() -> None:
